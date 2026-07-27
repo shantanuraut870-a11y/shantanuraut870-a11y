@@ -1,19 +1,20 @@
-## Hi there 👋
-# Hi there, I'm SU84R0 👋
+# Hi there, I'm Shantanu AKA SU84R0 👋
 
-### Aspiring Data Center Engineer | Linux System Administrator | Hardware Enthusiast
+### Data Center Facility Engineer | Linux Administrator | Hardware Architect
 
-I am an analytical, hands-on tinkerer passionate about infrastructure, system architecture, and making hardware do things it wasn't originally designed to do. My focus is on critical facilities operations, system optimization, and building practical logic to solve real-world technical problems. 
+I am a hands-on analytical thinker focused on infrastructure, system architecture, and pushing hardware beyond its standard limits. Backed by a strong foundation in Electronics and Telecommunication (EXTC), my expertise lies in critical facilities operations, system optimization, and applying practical logic to complex technical challenges. 
 
-Currently, I am pursuing an Electronics and Telecommunication (EXTC) diploma and actively studying Japanese (targeting JLPT N2) with the long-term goal of joining the Tier-1 Data Center industry in Japan.
+Equipped with technical Japanese language capabilities, my core objective is engineering and managing robust operations within the Tier-1 Data Center industry in Japan.
 
 ### 🛠️ What I Do & Troubleshoot
-*   **Deep-Level System Configuration:** Modifying X11 and Wayland display server configurations to force unsupported hardware capabilities (successfully configuring custom 100Hz refresh rates on 60Hz native monitors and more troubleshooting with display and display drivers).
-*   **Automation & Scripting:** Developing custom auto-garbage cleaner scripts to mitigate runaway memory leaks and purge massive GB junk 
-*   **AI Integration:** Built a custom VS Code AI extension integrating the Mistral AI API for streamlined development.
-*   **Hardware Architecture:** Managing and optimizing complex, multi-drive OS boot structures across NVMe, EVM SSDs, and WD Black/Purple HDD arrays on Linux environments (Kubuntu & Zorin OS).
+* **Display Server Optimization:** Modifying X11 and Wayland configurations to unlock hardware capabilities, including deep driver troubleshootings
+* **System Automation:** Developing custom Bash scripts for core system maintenance, including automated garbage collectors that mitigate memory leaks and efficiently clear gigabytes of temporary data.
+* **AI Integration:** Building practical development tools, such as a custom AI chat application powered by the Mistral AI API and more
+* **Hardware Architecture:** Managing and optimizing complex, multi-drive OS boot structures across every type of os and storage drives
 
-### 💻 Tech Stack & Tools
-*   **Operating Systems:** Kubuntu, Zorin OS Lite, Windows
-*   **Core Skills:** Hardware Troubleshooting, Bash/Shell Scripting, API Integration, Display Server Configs (X11/Wayland)
-*   **Currently Learning:** Cisco Networking Academy (Linux & Networking Essentials), Japanese (JLPT N3/N2 preparation)
+### 💻 Tech Stack & Infrastructure
+* **Operating Systems:** Kubuntu, Zorin OS Lite, Windows
+* **Core Capabilities:** Hardware Architecture, Bash/Shell Scripting, API Integration, Display Server Configs (X11/Wayland)
+* **Networking & Administration:** Cisco Networking, Linux System Administration, Infrastructure Optimization
+* Actually its more i will upload my stats skills here for an record and to help other devloper and people
+* 
