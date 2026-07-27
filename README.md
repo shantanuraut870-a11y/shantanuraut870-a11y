@@ -17,4 +17,5 @@ Equipped with technical Japanese language capabilities, my core objective is eng
 * **Core Capabilities:** Hardware Architecture, Bash/Shell Scripting, API Integration, Display Server Configs (X11/Wayland)
 * **Networking & Administration:** Cisco Networking, Linux System Administration, Infrastructure Optimization
 * Actually its more i will upload my stats skills here for an record and to help other devloper and people
-* 
+* SOME BADGES
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=shantanuraut870-a11y&langs_count=12&theme=shadow_blue)](https://github-stats-extended.vercel.app/api/top-langs?username=shantanuraut870-a11y&langs_count=12&theme=shadow_blue)
